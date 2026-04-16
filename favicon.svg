@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Eleva Media">
+  <defs>
+    <linearGradient id="mark" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B3DF5"/>
+      <stop offset="0.58" stop-color="#22C7A9"/>
+      <stop offset="1" stop-color="#FF8A65"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#111318"/>
+  <rect x="7" y="7" width="50" height="50" rx="12" fill="url(#mark)"/>
+  <path fill="#F8F8FC" d="M22 18h23v7H30v5h13v7H30v6h16v7H22V18Z"/>
+  <path fill="#111318" fill-opacity=".24" d="M46 50H22V18h6v25h18v7Z"/>
+</svg>
